@@ -6,7 +6,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Fitness">
-<meta name="theme-color" content="#0f0f23">
+<meta name="theme-color" content="#111111">
 <title>Fitness Master</title>
 <link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" href="icon-192.png">
@@ -14,10 +14,10 @@
 /* ── RESET & TOKENS ─────────────────────────────────────── */
 *{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 :root{
-  --bg:#0f0f23;--surf:#1a1a35;--surf2:#252548;--surf3:#2e2e58;
-  --acc:#7c6bff;--acc2:#5a52cc;
-  --ok:#00d68f;--warn:#ffb830;--danger:#ff4d6d;
-  --txt:#e2e2f0;--txt2:#9090b0;--brd:#2a2a50;
+  --bg:#111111;--surf:#1c1c1c;--surf2:#252525;--surf3:#2f2f2f;
+  --acc:#e53935;--acc2:#c62828;
+  --ok:#00d68f;--warn:#ffb830;--danger:#ff6b6b;
+  --txt:#e8e8e8;--txt2:#909090;--brd:#333333;
   --nav:65px;--hdr:56px;
   --sb:env(safe-area-inset-bottom,0px);
   --st:env(safe-area-inset-top,0px);
@@ -572,73 +572,73 @@ const GUIA = [
 ];
 
 // ══════════════════════════════════════════════════════════════
-// RUTINAS — MACROCICLO 2 BLOQUE 1
+// RUTINAS — MACROCICLO 3 BLOQUE 1
 // ══════════════════════════════════════════════════════════════
 const RUTINAS = {
   'Push 1':{
     desc:'Pecho dominante · Tríceps — HIPERTROFIA',fin:true,
     ex:[
-      {n:'Press inclinado mancuernas',meta:'4×6-10',sets:4,reps:8,kg:30},
-      {n:'Press plano en máquina',meta:'4×8-10',sets:4,reps:9,kg:0},
-      {n:'Aperturas pec deck',meta:'3×10-12',sets:3,reps:11,kg:0},
-      {n:'Press declinado máquina',meta:'3×10-12',sets:3,reps:11,kg:0},
-      {n:'Extensiones tríceps polea',meta:'4×10-12',sets:4,reps:11,kg:0},
-      {n:'Press francés mancuernas',meta:'3×10-12',sets:3,reps:11,kg:0},
-      {n:'Tríceps overhead polea',meta:'3×12-15',sets:3,reps:13,kg:0}
+      {n:'Press inclinado mancuernas',meta:'4×6-10 · RPE 7-8',sets:4,reps:8,kg:30},
+      {n:'Press plano en máquina',meta:'4×8-10 · RPE 7',sets:4,reps:9,kg:0},
+      {n:'Aperturas pec deck',meta:'3×10-12 · RPE 7',sets:3,reps:11,kg:0},
+      {n:'Press declinado máquina',meta:'3×10-12 · RPE 7',sets:3,reps:11,kg:0},
+      {n:'Extensiones tríceps polea',meta:'4×10-12 · RPE 7',sets:4,reps:11,kg:0},
+      {n:'Press francés mancuernas',meta:'3×10-12 · RPE 7',sets:3,reps:11,kg:0},
+      {n:'Tríceps overhead polea',meta:'3×12-15 · RPE 7',sets:3,reps:13,kg:0}
     ]},
   'Push 2':{
     desc:'Pecho dominante 2 · Tríceps — HIPERTROFIA',fin:true,
     ex:[
-      {n:'Press inclinado máquina',meta:'4×6-10',sets:4,reps:8,kg:0},
-      {n:'Press plano mancuernas',meta:'4×8-10',sets:4,reps:9,kg:25},
-      {n:'Cable crossover alto-bajo',meta:'3×12-15',sets:3,reps:13,kg:0},
-      {n:'Aperturas mancuernas banco plano',meta:'3×10-12',sets:3,reps:11,kg:0},
-      {n:'Fondos en máquina',meta:'3×8-10',sets:3,reps:9,kg:0},
-      {n:'Extensiones tríceps unilateral polea',meta:'3×12-15',sets:3,reps:13,kg:0},
-      {n:'Kickback tríceps polea',meta:'3×12-15',sets:3,reps:13,kg:0}
+      {n:'Press inclinado máquina',meta:'4×6-10 · RPE 7-8',sets:4,reps:8,kg:0},
+      {n:'Press plano mancuernas',meta:'4×8-10 · RPE 7',sets:4,reps:9,kg:25},
+      {n:'Cable crossover alto-bajo',meta:'3×12-15 · RPE 7',sets:3,reps:13,kg:0},
+      {n:'Aperturas mancuernas banco plano',meta:'3×10-12 · RPE 7',sets:3,reps:11,kg:0},
+      {n:'Fondos en máquina',meta:'3×8-10 · RPE 7',sets:3,reps:9,kg:0},
+      {n:'Extensiones tríceps unilateral polea',meta:'3×12-15 · RPE 7',sets:3,reps:13,kg:0},
+      {n:'Kickback tríceps polea',meta:'3×12-15 · RPE 7',sets:3,reps:13,kg:0}
     ]},
   'Pull 1':{
     desc:'Espalda · Bíceps énfasis — HIPERTROFIA',fin:true,
     ex:[
-      {n:'Jalón al pecho agarre neutro',meta:'4×6-10',sets:4,reps:8,kg:0},
-      {n:'Remo en máquina apoyado',meta:'4×8-10',sets:4,reps:9,kg:0},
-      {n:'Pull-over polea',meta:'3×12-15',sets:3,reps:13,kg:0},
-      {n:'Face pulls',meta:'3×12-15',sets:3,reps:13,kg:0},
-      {n:'Curl barra Z',meta:'4×10-12',sets:4,reps:11,kg:0},
-      {n:'Curl predicador máquina',meta:'3×10-12',sets:3,reps:11,kg:0},
-      {n:'Curl martillo',meta:'3×10-12',sets:3,reps:11,kg:0}
+      {n:'Jalón al pecho agarre neutro',meta:'4×6-10 · RPE 7-8',sets:4,reps:8,kg:0},
+      {n:'Remo en máquina apoyado',meta:'4×8-10 · RPE 7',sets:4,reps:9,kg:0},
+      {n:'Pull-over polea',meta:'3×12-15 · RPE 7',sets:3,reps:13,kg:0},
+      {n:'Face pulls',meta:'3×12-15 · RPE 7',sets:3,reps:13,kg:0},
+      {n:'Curl barra Z',meta:'4×10-12 · RPE 7',sets:4,reps:11,kg:0},
+      {n:'Curl predicador máquina',meta:'3×10-12 · RPE 7',sets:3,reps:11,kg:0},
+      {n:'Curl martillo',meta:'3×10-12 · RPE 7',sets:3,reps:11,kg:0}
     ]},
   'Pull 2':{
     desc:'Espalda · Bíceps énfasis 2 — HIPERTROFIA',fin:true,
     ex:[
-      {n:'Remo V-bar polea baja',meta:'4×6-10',sets:4,reps:8,kg:0},
-      {n:'Jalón agarre amplio',meta:'3×8-10',sets:3,reps:9,kg:0},
-      {n:'Remo T-bar apoyado',meta:'3×8-10',sets:3,reps:9,kg:0},
-      {n:'Face pulls',meta:'3×12-15',sets:3,reps:13,kg:0},
-      {n:'Curl predicador',meta:'3×10-12',sets:3,reps:11,kg:0},
-      {n:'Curl concentrado',meta:'3×10-12',sets:3,reps:11,kg:0},
-      {n:'Curl 21s barra Z',meta:'2×21',sets:2,reps:21,kg:0}
+      {n:'Remo V-bar polea baja',meta:'4×6-10 · RPE 7-8',sets:4,reps:8,kg:0},
+      {n:'Jalón agarre amplio',meta:'3×8-10 · RPE 7',sets:3,reps:9,kg:0},
+      {n:'Remo T-bar apoyado',meta:'3×8-10 · RPE 7',sets:3,reps:9,kg:0},
+      {n:'Face pulls',meta:'3×12-15 · RPE 7',sets:3,reps:13,kg:0},
+      {n:'Curl predicador',meta:'3×10-12 · RPE 7',sets:3,reps:11,kg:0},
+      {n:'Curl concentrado',meta:'3×10-12 · RPE 7',sets:3,reps:11,kg:0},
+      {n:'Curl 21s barra Z',meta:'2×21 · RPE 7',sets:2,reps:21,kg:0}
     ]},
   'Legs 1':{
     desc:'Cuádriceps · Core · Pantorrillas — HIPERTROFIA',fin:true,
     ex:[
-      {n:'Hack squat',meta:'4×6-10',sets:4,reps:8,kg:0},
-      {n:'Prensa de pierna',meta:'3×8-10',sets:3,reps:9,kg:0},
-      {n:'Extensión de cuádriceps',meta:'3×10-12',sets:3,reps:11,kg:0},
-      {n:'Curl femoral tumbado',meta:'3×10-12',sets:3,reps:11,kg:0},
-      {n:'Pantorrilla de pie',meta:'3×12-15',sets:3,reps:13,kg:0},
+      {n:'Hack squat',meta:'4×6-10 · RPE 7-8',sets:4,reps:8,kg:0},
+      {n:'Prensa de pierna',meta:'3×8-10 · RPE 7',sets:3,reps:9,kg:0},
+      {n:'Extensión de cuádriceps',meta:'3×10-12 · RPE 7',sets:3,reps:11,kg:0},
+      {n:'Curl femoral tumbado',meta:'3×10-12 · RPE 7',sets:3,reps:11,kg:0},
+      {n:'Pantorrilla de pie',meta:'3×12-15 · RPE 7',sets:3,reps:13,kg:0},
       {n:'Plancha frontal',meta:'3×40s',sets:3,reps:1,kg:0},
-      {n:'Crunch polea',meta:'3×12-15',sets:3,reps:13,kg:0}
+      {n:'Crunch polea',meta:'3×12-15 · RPE 7',sets:3,reps:13,kg:0}
     ]},
   'Legs 2':{
     desc:'Glúteo · Cadena posterior — HIPERTROFIA',fin:true,
     ex:[
-      {n:'Hip thrust máquina',meta:'4×6-10',sets:4,reps:8,kg:0},
-      {n:'Peso muerto rumano mancuernas',meta:'4×8-10',sets:4,reps:9,kg:22.5},
-      {n:'Curl femoral tumbado',meta:'3×10-12',sets:3,reps:11,kg:0},
-      {n:'Abductores (máquina)',meta:'3×12-15',sets:3,reps:13,kg:0},
-      {n:'Aductores (máquina)',meta:'3×10-12',sets:3,reps:11,kg:0},
-      {n:'Pantorrilla sentado',meta:'3×12-15',sets:3,reps:13,kg:0}
+      {n:'Hip thrust máquina',meta:'4×6-10 · RPE 7-8',sets:4,reps:8,kg:0},
+      {n:'Peso muerto rumano mancuernas',meta:'4×8-10 · RPE 7',sets:4,reps:9,kg:22.5},
+      {n:'Curl femoral tumbado',meta:'3×10-12 · RPE 7',sets:3,reps:11,kg:0},
+      {n:'Abductores (máquina)',meta:'3×12-15 · RPE 7',sets:3,reps:13,kg:0},
+      {n:'Aductores (máquina)',meta:'3×10-12 · RPE 7',sets:3,reps:11,kg:0},
+      {n:'Pantorrilla sentado',meta:'3×12-15 · RPE 7',sets:3,reps:13,kg:0}
     ]}
 };
 
